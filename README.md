@@ -1,16 +1,27 @@
-## Hi there 👋
+# 👋 Hey, I'm Fiscal
 
-<!--
-**FiscalsCyberLab/FiscalsCyberLab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring **SOC analyst** and future **penetration tester** currently working through a structured 22-month cybersecurity roadmap.
 
-Here are some ideas to get you started:
+## 🔭 What I'm working on right now
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Linux fundamentals (permissions, processes, services, package management)
+- Bash scripting for automation and recon
+- Building small labs in Kali Linux and documenting everything
+
+## 🧪 Labs & Projects
+
+- [linux-labs](https://github.com/FiscalsCyberLab/linux-labs)  
+  Hands-on Linux and SOC analysis practice: permissions, logs, processes, and Bash scripting.
+
+## 🧰 Tools & Tech
+
+- Linux (Kali)
+- Bash
+- Git & GitHub
+- Basic networking (ping, ssh, etc.)
+
+## 🎯 Current Goals (Short Term)
+
+- Build my first port scanner and recon scripts in Bash
+- Start a small home lab for security practice
+- Land a remote-friendly junior cybersecurity role in the future
